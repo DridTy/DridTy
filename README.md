@@ -40,6 +40,8 @@ Translations for a better gaming experience.
 </tr>
 </table>
 
+[Português BR](https://github.com/DridTy/GranSaga-Language-Launcher/blob/main/README.pt-BR.md) · [English](https://github.com/DridTy/GranSaga-Language-Launcher/blob/main/README.md)
+
 <table>
 <tr>
 <td width="240" align="center">
@@ -56,7 +58,3 @@ Translations for a better gaming experience.
 </td>
 </tr>
 </table>
-
-[Português BR](https://github.com/DridTy/GranSaga-Language-Launcher/blob/main/README.pt-BR.md) · [English](https://github.com/DridTy/GranSaga-Language-Launcher/blob/main/README.md)
-
-
