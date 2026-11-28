@@ -40,6 +40,23 @@ Translations for a better gaming experience.
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="240" align="center">
+<a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer"><img src="https://raw.githubusercontent.com/DridTy/Muv-Luv-Girls-Garden-Localizer/main/assets/project-icon.png" width="220" alt="Girls Garden Localizer PT-BR e Español"></a>
+</td>
+<td>
+<h3><a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer">GIRLS GARDEN LOCALIZER</a></h3>
+<p><code>v1.0 PÚBLICA</code> <code>PT-BR / ESPAÑOL</code> <code>WINDOWS X64 · STEAM + PATCH X</code></p>
+<p>Tradução comunitária para <b>Muv-Luv Girls Garden</b>, com seleção de idioma, verificação de compatibilidade, backup, restauração e consulta de novas versões pelo GitHub. Inclui menus e conteúdos selecionados; a cobertura e a revisão continuam em andamento.</p>
+
+<p><a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer"><b>VER O PROJETO →</b></a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.0/MuvLuv-Girls-Garden-Localizer-v1.0-STEAM-X-PTBR-ES.zip">BAIXAR / DESCARGAR</a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.0">NOTAS DA VERSÃO</a></p>
+<p>Requer o <b>Patch X oficial</b> e o download dos recursos internos pelo <b>Download All</b>. Extraia o ZIP inteiro, feche o jogo para aplicar e mantenha <b>English</b> nas opções do cliente.</p>
+<p><a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/blob/main/README.md">Português BR</a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/blob/main/README.es.md">Español</a> · <a href="https://discord.com/channels/1392439567293878282/1560208781613342812">Patch X oficial</a></p>
+</td>
+</tr>
+</table>
+
 [Português BR](https://github.com/DridTy/GranSaga-Language-Launcher/blob/main/README.pt-BR.md) · [English](https://github.com/DridTy/GranSaga-Language-Launcher/blob/main/README.md)
 
 
