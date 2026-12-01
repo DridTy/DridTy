@@ -14,11 +14,11 @@ Translations for a better gaming experience.
 </td>
 <td>
 <h3><a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer">GIRLS GARDEN LOCALIZER</a></h3>
-<p><code>v1.0.6 · BETA 3</code> <code>PT-BR / ESPAÑOL</code> <code>WINDOWS X64 · STEAM + PATCH X / EROLABS X</code></p>
+<p><code>v1.0.7</code> <code>PT-BR / ESPAÑOL</code> <code>WINDOWS X64 · STEAM + PATCH X / EROLABS X</code></p>
 <p>Tradução comunitária para <b>Muv-Luv Girls Garden</b>, com seleção de idioma, verificação de compatibilidade, backup, restauração e consulta de novas versões pelo GitHub. Inclui menus e conteúdos selecionados; a cobertura e a revisão continuam em andamento.</p>
 
-<p><a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer"><b>VER O PROJETO →</b></a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.6/MuvLuv-Girls-Garden-Localizer-v1.0.6-beta.3-STEAM-EROLABS-PTBR-ES.zip">BAIXAR / DESCARGAR</a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.6">NOTAS DA VERSÃO</a></p>
-<p><b>Novidade da v1.0.6:</b> suporte ao Erolabs X (Windows 1.0.75 (64)) além da Steam (build 26759150 com Patch X oficial). Na Steam, quem usa o mod Cockpit de Renari deve baixar a <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.3">v1.0.3</a>.</p>
+<p><a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer"><b>VER O PROJETO →</b></a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v1.0.7/MuvLuv-Girls-Garden-Localizer-v1.0.7-STEAM-EROLABS-PTBR-ES.zip">BAIXAR / DESCARGAR</a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v1.0.7">NOTAS DA VERSÃO</a></p>
+<p><b>Novidades da v1.0.7:</b> compatibilidade após a manutenção de 1º de dezembro com Steam build 26966939 (Patch X oficial) e Erolabs X 1.0.76 no Windows. A Steam e o Erolabs podem usar idiomas diferentes no mesmo PC.</p>
 <p>Confira <b>Baixar tudo / Download All</b>, extraia o ZIP completo do Localizer, aplique com o jogo fechado e mantenha <b>English</b> nas opções do jogo.</p>
 <p><a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/blob/main/README.md">Português BR</a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/blob/main/README.es.md">Español</a> · <a href="https://discord.com/channels/1392439567293878282/1560208781613342812">Patch X oficial</a></p>
 </td>
