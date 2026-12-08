@@ -32,11 +32,12 @@ Translations for a better gaming experience.
 </td>
 <td>
 <h3><a href="https://github.com/DridTy/PGR-Traducao-PT-BR">PGR LOCALIZER</a></h3>
-<p><code>v1.0.1 · VERSÃO BETA 4 PÚBLICA</code> <code>PORTUGUÊS BRASILEIRO</code> <code>WINDOWS · STEAM GLOBAL</code></p>
+<p><code>v1.0.6</code> <code>PORTUGUÊS BRASILEIRO</code> <code>WINDOWS · STEAM GLOBAL</code></p>
 <p>Instalador de tradução para <b>Punishing: Gray Raven</b>, com aplicação em um clique, verificação automática de compatibilidade, backup, restauração dos originais e consulta de novas versões pelo GitHub.</p>
 
-<p><a href="https://github.com/DridTy/PGR-Traducao-PT-BR"><b>VER O PROJETO →</b></a> · <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.1/PGR-PTBR-v1.0.1-STEAM-4.9.1.zip">BAIXAR TRADUÇÃO</a> · <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases">NOTAS DA VERSÃO</a></p>
-<p>Pacote completo e independente das versões anteriores. Extraia o ZIP inteiro, feche o jogo e clique em <b>Aplicar PT-BR</b>. Inicie pela Steam e mantenha o idioma do cliente em inglês.</p>
+<p><a href="https://github.com/DridTy/PGR-Traducao-PT-BR"><b>VER O PROJETO →</b></a> · <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.6/PGR-PTBR-v1.0.6-STEAM-4.9.1.zip">BAIXAR TRADUÇÃO</a> · <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/tag/v1.0.6">NOTAS DA VERSÃO</a></p>
+<p><b>Novidades da v1.0.6:</b> 97 cenas legendadas em PT-BR e um tradutor local que complementa o mod em 504 pontos de texto mapeados. O modelo já vem no ZIP e é carregado ao abrir o jogo.</p>
+<p>Prévia para Steam 4.9.1 (build 26260993). Extraia o ZIP inteiro, feche o jogo e clique em <b>Aplicar tudo</b>. Inicie pela Steam com o idioma em inglês.</p>
 </td>
 </tr>
 </table>
