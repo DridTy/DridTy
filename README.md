@@ -51,13 +51,15 @@ Translations for a better gaming experience.
 </td>
 <td>
 <h3><a href="https://github.com/DridTy/GranSaga-Language-Launcher">GRAN SAGA LOCALIZER</a></h3>
-<p><code>v0.4.5 PREVIEW</code> <code>PT-BR / ENGLISH</code> <code>WINDOWS X64</code></p>
-<p>Instalador de traduções para <b>Gran Saga RU / 4game</b>, com escolha de idioma, verificação de compatibilidade, backup e restauração do russo original.</p>
+<p><code>v2.0.0</code> <code>PT-BR / ENGLISH / ESPAÑOL</code> <code>WINDOWS X64 · 4GAME CIS</code></p>
+<p>Tradução comunitária para <b>Gran Saga RU / 4game</b>, com três idiomas no mesmo ZIP, verificação da instalação, troca de idioma e restauração do estado anterior.</p>
 
-<p><a href="https://github.com/DridTy/GranSaga-Language-Launcher"><b>VER O PROJETO →</b></a> · <a href="https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v0.4.5-review-preview/GranSagaLocalizer-v0.4.5-review-preview.zip">BAIXAR / DOWNLOAD</a> · <a href="https://github.com/DridTy/GranSaga-Language-Launcher/releases/tag/v0.4.5-review-preview">NOTAS DA VERSÃO</a></p>
+<p><a href="https://github.com/DridTy/GranSaga-Language-Launcher"><b>VER O PROJETO →</b></a> · <a href="https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v2.0.0/GranSagaLocalizer-v2.0.0.zip">BAIXAR / DOWNLOAD / DESCARGAR</a> · <a href="https://github.com/DridTy/GranSaga-Language-Launcher/releases/tag/v2.0.0">NOTAS DA VERSÃO</a></p>
+<p><b>Novidades da v2.0.0:</b> espanhol, revisão do prólogo e dos episódios 2 e 3 do capítulo 4, Livro de missões offline com 312 episódios e glossário de 31 termos por idioma. Áudio e resolução preservados.</p>
+<p>Compatível com Gran Saga RU <code>1.1.0.162217.874639</code> (4game CIS). Extraia o ZIP completo, feche o jogo e aplique a tradução no Localizer. Mantenha o idioma de texto do jogo em russo.</p>
 <p><a href="https://gamebanana.com/tools/24612">GameBanana</a> · <a href="https://ru.4game.ru/gransaga/">Instalar o jogo — 4game oficial</a></p>
 </td>
 </tr>
 </table>
 
-[Português BR](https://github.com/DridTy/GranSaga-Language-Launcher/blob/main/README.pt-BR.md) · [English](https://github.com/DridTy/GranSaga-Language-Launcher/blob/main/README.md)
+[Português BR](https://github.com/DridTy/GranSaga-Language-Launcher/blob/main/README.pt-BR.md) · [English](https://github.com/DridTy/GranSaga-Language-Launcher/blob/main/README.md) · [Español](https://github.com/DridTy/GranSaga-Language-Launcher/blob/main/README.es.md)
