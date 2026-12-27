@@ -51,12 +51,12 @@ Translations for a better gaming experience.
 </td>
 <td>
 <h3><a href="https://github.com/DridTy/GranSaga-Language-Launcher">GRAN SAGA LOCALIZER</a></h3>
-<p><code>v2.0.0</code> <code>PT-BR / ENGLISH / ESPAÑOL</code> <code>WINDOWS X64 · 4GAME CIS</code></p>
-<p>Tradução comunitária para <b>Gran Saga RU / 4game</b>, com três idiomas no mesmo ZIP, verificação da instalação, troca de idioma e restauração do estado anterior.</p>
+<p><code>v2.0.3 PREVIEW</code> <code>PT-BR / ENGLISH / ESPAÑOL</code> <code>WINDOWS X64 · 4GAME CIS</code></p>
+<p>Tradução comunitária para <b>Gran Saga RU / 4game</b>, com três idiomas no mesmo ZIP, verificação da instalação, troca de idioma e restauração do russo.</p>
 
-<p><a href="https://github.com/DridTy/GranSaga-Language-Launcher"><b>VER O PROJETO →</b></a> · <a href="https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v2.0.0/GranSagaLocalizer-v2.0.0.zip">BAIXAR / DOWNLOAD / DESCARGAR</a> · <a href="https://github.com/DridTy/GranSaga-Language-Launcher/releases/tag/v2.0.0">NOTAS DA VERSÃO</a></p>
-<p><b>Novidades da v2.0.0:</b> espanhol, revisão do prólogo e dos episódios 2 e 3 do capítulo 4, Livro de missões offline com 312 episódios e glossário de 31 termos por idioma. Áudio e resolução preservados.</p>
-<p>Compatível com Gran Saga RU <code>1.1.0.162217.874639</code> (4game CIS). Extraia o ZIP completo, feche o jogo e aplique a tradução no Localizer. Mantenha o idioma de texto do jogo em russo.</p>
+<p><a href="https://github.com/DridTy/GranSaga-Language-Launcher"><b>VER O PROJETO →</b></a> · <a href="https://github.com/DridTy/GranSaga-Language-Launcher/releases/download/v2.0.3/GranSagaLocalizer-v2.0.3-preview.zip">BAIXAR / DOWNLOAD / DESCARGAR</a> · <a href="https://github.com/DridTy/GranSaga-Language-Launcher/releases/tag/v2.0.3">NOTAS DA VERSÃO</a></p>
+<p><b>Novidades da v2.0.3:</b> 1.503 novos registros em PT-BR em 17 tabelas, busca avançada no Livro de missões offline, atualizações automáticas em segundo plano pelo GitHub, restauração do russo e melhorias na instalação, backup e recuperação.</p>
+<p>Compatível com Gran Saga RU <code>1.1.0.162217.874639</code> (4game CIS). Extraia o ZIP completo em pasta permanente e gravável, feche o jogo e aplique a tradução no Localizer. Mantenha o idioma de texto do jogo em russo. Atualizar o launcher não reaplica a tradução. Prévia testada em cópias isoladas; validação em jogo pendente.</p>
 <p><a href="https://gamebanana.com/tools/24612">GameBanana</a> · <a href="https://ru.4game.ru/gransaga/">Instalar o jogo — 4game oficial</a></p>
 </td>
 </tr>
