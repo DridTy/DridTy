@@ -14,12 +14,13 @@ Translations for a better gaming experience.
 </td>
 <td>
 <h3><a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer">GIRLS GARDEN LOCALIZER</a></h3>
-<p><code>v2.0.1</code> <code>PT-BR / ESPAÑOL</code> <code>WINDOWS X64 · STEAM + PATCH X / EROLABS X</code></p>
+<p><code>v3.0.0</code> <code>PT-BR / ESPAÑOL</code> <code>WINDOWS X64 · STEAM + PATCH X / EROLABS X</code></p>
 <p>Tradução comunitária para <b>Muv-Luv Girls Garden</b>, com seleção de idioma, verificação de compatibilidade, backup, restauração e consulta de novas versões pelo GitHub. Inclui menus e conteúdos selecionados; a cobertura e a revisão continuam em andamento.</p>
 
-<p><a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer"><b>VER O PROJETO →</b></a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/v2.0.1/MuvLuv-Girls-Garden-Localizer-v2.0.1-STEAM-EROLABS-PTBR-ES.zip">BAIXAR / DESCARGAR</a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/v2.0.1">NOTAS DA VERSÃO</a></p>
-<p><b>Novidades da v2.0.1:</b> suporte à Steam build 27401527 + Patch X oficial, correção dos menus após a atualização de 15/12 e suporte ao Erolabs X 1.0.81 no Windows. O Localizer agora baixa versões estáveis em segundo plano e confere o SHA-256.</p>
-<p>Se você usa a v2.0.0 ou anterior, baixe e extraia o ZIP completo da v2.0.1. Para atualizar a tradução no jogo, aplique com o jogo fechado. Se os menus da Steam não abrirem, restaure primeiro pelo Localizer. Depois, conclua <b>Baixar tudo / Download All</b>, feche o jogo e aplique o idioma. Mantenha <b>English</b> nas opções.</p>
+<p><a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer"><b>VER O PROJETO →</b></a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/download/V3.0.0/MuvLuv-Girls-Garden-Localizer-v3.0.0-STEAM-EROLABS-PTBR-ES.zip">BAIXAR / DESCARGAR</a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/releases/tag/V3.0.0">NOTAS DA VERSÃO</a></p>
+<p><b>Novidades da v3.0.0:</b> launcher redesenhado, tradutor automático offline integrado para PT-BR e espanhol (CPU, sem OCR ou API), cache por idioma e 1.263 novas entradas no dicionário. Cobertura ampliada de menus, missões, eventos e diálogos, atualização automática com SHA-256 e reconhecimento de mods.</p>
+<p>Compatível com Steam build <code>27401527</code> + Patch X e Erolabs X Windows <code>1.0.81</code>. Traduções automáticas e cobertura em revisão.</p>
+<p>Se você usa a v2.0.1 ou anterior, baixe e extraia o ZIP completo da v3.0.0 em uma nova pasta. Para atualizar a tradução no jogo, aplique com o jogo fechado. Se os menus da Steam não abrirem, restaure primeiro pelo Localizer. Depois, conclua <b>Baixar tudo / Download All</b>, feche o jogo e aplique o idioma. Mantenha <b>English</b> nas opções.</p>
 <p><a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/blob/main/README.md">Português BR</a> · <a href="https://github.com/DridTy/Muv-Luv-Girls-Garden-Localizer/blob/main/README.es.md">Español</a> · <a href="https://discord.com/channels/1392439567293878282/1560208781613342812">Patch X oficial</a></p>
 </td>
 </tr>
